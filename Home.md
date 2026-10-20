@@ -1,4 +1,4 @@
-[**@storehouse/redis**](README.md)
+[**@storehouse/redis**](https://github.com/kisiwu/storehouse-redis#readme)
 
 ***
 
